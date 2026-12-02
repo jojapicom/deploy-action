@@ -1,6 +1,6 @@
 name: Deploy to JoJ API
 description: "Deploy a JoJ API Worker with the jojapi CLI: a preview deployment for every pull request, production on the default branch."
-author: Apryco, LLC
+author: JoJ API
 branding:
   icon: upload-cloud
   color: blue
